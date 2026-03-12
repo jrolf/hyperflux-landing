@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HyperFlux</title>
+  <meta name="description" content="The missing layer between agents and organizations. HyperFlux.ai.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;1,400&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <canvas id="field-canvas" aria-hidden="true"></canvas>
+
+  <main>
+
+    <!-- Screen 1 — Entry -->
+    <section class="screen screen--entry">
+      <div class="frame">
+        <span class="mono-label reveal" style="--d:0ms">HyperFlux / 2026</span>
+        <h1 class="hero-word reveal" style="--d:300ms">HyperFlux</h1>
+        <p class="hero-sub reveal" style="--d:600ms">The missing layer between agents and organizations.</p>
+      </div>
+      <div class="scroll-cue reveal" style="--d:1400ms" aria-hidden="true">
+        <span class="mono-label">Scroll</span>
+        <svg width="14" height="24" viewBox="0 0 14 24" fill="none"><path d="M7 0v20m0 0l-5-5m5 5l5-5" stroke="currentColor" stroke-width="1.2"/></svg>
+      </div>
+    </section>
+
+    <!-- Screen 2 — The Gap -->
+    <section class="screen screen--thesis">
+      <div class="frame frame--narrow">
+        <p class="thesis reveal" style="--d:0ms">
+          Right now, your agents don't have job descriptions. They don't
+          have budgets. They don't report to <em>anyone.</em>
+        </p>
+        <p class="thesis-follow reveal" style="--d:280ms">
+          That is the gap. Not better models. Not faster inference. The
+          missing piece is organizational&thinsp;&mdash;&thinsp;and almost
+          no one is building for it.
+        </p>
+      </div>
+    </section>
+
+    <!-- Screen 3 — The Reframe -->
+    <section class="screen screen--thesis">
+      <div class="frame frame--narrow frame--right">
+        <p class="thesis reveal" style="--d:0ms">
+          We have been treating AI like infrastructure. It is
+          becoming <em>headcount.</em>
+        </p>
+        <p class="thesis-follow reveal" style="--d:280ms">
+          The moment agents start doing knowledge work&thinsp;&mdash;&thinsp;making
+          judgment calls, holding context, operating across
+          projects&thinsp;&mdash;&thinsp;you need the same things you need
+          for people. Roles. Visibility. Accountability. Cost controls.
+        </p>
+      </div>
+    </section>
+
+    <!-- Screen 4 — The Audit -->
+    <section class="screen screen--thesis">
+      <div class="frame frame--narrow">
+        <p class="thesis reveal" style="--d:0ms">
+          The problem with black-box agents is not philosophical.
+          It is <em>operational.</em> You cannot optimize what you
+          cannot see. You cannot trust what you cannot audit.
+        </p>
+        <p class="thesis-follow reveal" style="--d:280ms">
+          Could you explain to your CFO what your agents did last
+          Tuesday and what it cost? If the answer is no, the problem
+          isn't the agents. It's the infrastructure around them.
+          We build the glass box.
+        </p>
+      </div>
+    </section>
+
+    <!-- Screen 5 — The Default Path -->
+    <section class="screen screen--thesis">
+      <div class="frame frame--narrow frame--right">
+        <p class="thesis reveal" style="--d:0ms">
+          There is a version of the future where every company runs
+          hundreds of agents and nobody can explain what they do.
+          That is the <em>default</em> path.
+        </p>
+        <p class="thesis-follow reveal" style="--d:280ms">
+          We are building the alternative: organizations where AI is
+          as legible and accountable as the people it works alongside.
+        </p>
+      </div>
+    </section>
+
+    <!-- Screen 6 — The New Role -->
+    <section class="screen screen--thesis">
+      <div class="frame frame--narrow">
+        <p class="thesis reveal" style="--d:0ms">
+          The job title that matters most in five years does not exist
+          yet. It sits somewhere between engineering manager and
+          fleet <em>operator.</em>
+        </p>
+        <p class="thesis-follow reveal" style="--d:280ms">
+          We are building the tooling for that role&thinsp;&mdash;&thinsp;the
+          person who composes human judgment and machine capability
+          into a single functioning org.
+        </p>
+      </div>
+    </section>
+
+    <!-- Screen 7 — Signals -->
+    <section class="screen screen--signals">
+      <div class="frame signals">
+        <span class="mono-label reveal" style="--d:0ms">The signals</span>
+        <ul class="signal-list">
+          <li class="signal-line reveal" style="--d:100ms; --indent:0%">agents with job descriptions</li>
+          <li class="signal-line signal-line--accent reveal" style="--d:220ms; --indent:12%">cost per task, not cost per month</li>
+          <li class="signal-line reveal" style="--d:340ms; --indent:4%">the org chart includes software</li>
+          <li class="signal-line signal-line--accent reveal" style="--d:460ms; --indent:18%">legible reasoning</li>
+          <li class="signal-line reveal" style="--d:580ms; --indent:8%">the glass box</li>
+          <li class="signal-line reveal" style="--d:700ms; --indent:22%">after the demo, the hard part</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Screen 8 — Waitlist -->
+    <section class="screen screen--waitlist">
+      <div class="frame frame--center">
+        <span class="mono-label reveal" style="--d:0ms">Early access</span>
+        <h2 class="waitlist-title reveal" style="--d:200ms">We are building this now.</h2>
+        <p class="waitlist-sub reveal" style="--d:400ms">If the direction resonates, leave your email. We'll be in touch.</p>
+
+        <form
+          class="waitlist-form reveal"
+          style="--d:600ms"
+          id="waitlist-form"
+          action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="HyperFlux Waitlist">
+          <div class="form-pill">
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="you@company.com"
+              required
+              autocomplete="email"
+            >
+            <button type="submit" class="submit-btn">Enter</button>
+          </div>
+          <!-- Replace YOUR_FORM_ID with your Formspree form ID before publishing -->
+        </form>
+
+        <footer class="site-mark reveal" style="--d:900ms">HyperFlux.ai</footer>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>
